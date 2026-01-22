@@ -1,0 +1,49 @@
+@baseUrl = http://localhost:3000
+
+### tRPC greetings
+GET {{baseUrl}}/trpc/greetings
+Content-Type: application/json
+
+
+### tRPC hello userName
+POST {{baseUrl}}/trpc/hello
+Content-Type: application/json
+
+{
+    "name": "Sohan"
+}
+
+
+### tRPC createUser
+POST {{baseUrl}}/trpc/createUser
+Content-Type: application/json
+
+{
+    "name": "Sohan",
+    "email": "sohan@example.com"
+}
+
+### tRPC getUsers
+GET {{baseUrl}}/trpc/getUsers
+Content-Type: application/json
+
+### GET user by id
+GET {{baseUrl}}/trpc/getUserById?input={"id":1}
+Content-Type: application/json
+
+### tRPC updateUser
+POST {{baseUrl}}/trpc/updateUser
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Sohan Guptha"
+}
+
+### tRPC deleteUser
+POST {{baseUrl}}/trpc/deleteUser
+Content-Type: application/json
+
+{
+  "id": 1
+}
